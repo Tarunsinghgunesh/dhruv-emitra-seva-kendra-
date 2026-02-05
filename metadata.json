@@ -1,0 +1,7 @@
+{
+  "name": "Dhruv E-Mitra Seva Kendra",
+  "description": "A premium, modern government-authorized digital citizen service center website for citizens of Bharatpur and beyond.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
